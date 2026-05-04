@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Landing Page</title>
+  <style>
+    *{
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    body{
+      line-height: 1.6;
+    }
+    .container{
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .hero{
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      margin: 40px 0;
+      gap: 20px; 
+    }
+    .hero img{
+      width: 100%;
+      max-width: 400px;
+      border-radius: 10px;
+      border: 2px solid purple;
+    }
+    .text-hero{
+      flex: 1;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      border: 2px solid purple;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 20px;
+      border: none;
+      background:lightseagreen;
+      color: white;
+      font-size: 1.1rem;
+      border-radius: 5px;
+    }
+    .features{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin: 40px 0;
+    }
+    .feature-box{
+      flex: 1 1 250px;
+      padding: 20px;
+      background: white;
+      border: 2px solid darkcyan;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .testimonials {
+      margin: 40px 0;
+    }
+    .testimonial{
+      background: #82b6b6;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-left: 10px solid darkslategray;
+      border-right: 10px solid darkolivegreen;
+      border-radius: 10px;
+    }
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+  </head>
+  <body>
+    <div class="container">
+      <section class="hero">
+        <img src="images/5.jpg" alt="Product image">
+        <div class="text-hero">
+          <h1>Amazing Prouct</h1>
+          <p>Smartwatches have quickly become one of the most amazing and versatile gadgets in today’s tech-driven world. 
+            These compact devices do much more than just tell time—they act like a personal assistant right on your wrist.
+             With features such as fitness tracking, heart rate monitoring, GPS navigation, and instant notifications for calls and messages, 
+             smartwatches help users stay connected and organized throughout the day.</p>
+             <button class="btn">Buy Now</button>
+        </div>
+      </section>
+      <section class="features">
+        <div class="feature-box">
+          <h3>GPS and Navigation</h3>
+          <p>Many smartwatches include GPS features that help in navigation and tracking outdoor activities like running or cycling.</p>
+        </div>
+        <div class="feature-box">
+          <h3>Smart Payment Options</h3>
+          <p>Some smartwatches allow contactless payments, making shopping quick and convenient without carrying cash or cards.</p>
+        </div>
+        <div class="feature-box">
+          <h3>Useful Daily Tools</h3>
+          <p>Smartwatches provide features like alarms, timers, reminders, and calendars to help manage daily tasks efficiently.</p>
+        </div>
+      </section>
+      <section class="testimonials">
+        <div class="testimonial">
+          <p>"Excellent quality and great value."</p>
+          <strong>Shaurya</strong>
+        </div>
+        <div class="testimonial">
+          <p>A highly useful and amazing product.</p>
+          <strong>Yuvraj</strong>
+        </div>
+      </section>
+    </div>
+  </body>

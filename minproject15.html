@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Responsive Landing Page</title>
+         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="header">
+  <div class="header-container">
+    <div class="header-right">
+      <a href="#" class="logo">Product</a>
+    </div>
+    <!-- CENTER: Menu -->
+    <nav class="header-menu" id="menu">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Contact</a>
+      <a href="#" class="btn menu-btn">Contact Me</a>
+    </nav>
+    <div class="header-left">
+      <a href="#" class="btn">Contact Me</a>
+    </div>
+    <div class="hamburger" id="hamburger">☰</div>
+  </div>
+</header>
+        <section class="hero">
+    <h1>Modern Bluetooth Wireless Headphone</h1>
+    <a href="#" class="btn">Buy Now</a>
+</section>
+<!--------------------------Product Features Section-------------------------->
+<section  class="feature-box">
+    <h1>Features Section</h1>
+    <div class="box">
+        <div class="card">
+            <img src="images/8.jpg">
+            <h2>Wireless Headphones</h2>
+            <p>Crystal clear sound with noise cancellation and 24-Hour Battery life.</p>
+            <button class="btn">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="images/5.jpg">
+            <h2>Smartwatch</h2>
+            <p>Track fitness, heart rate and  notifications with this stylish smart companion.</p>
+            <button class="btn">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="images/10.jpg">
+            <h2>Stylish Sunglasses</h2>
+            <p>UV-protected Sunglasses with a luxury gold frame and sleek design.</p>
+            <button class="btn">Add to Cart</button>
+        </div>
+        </div>
+</section>
+<!----------------------Testimonials Section------------------->
+<section class="Testimonials">
+    <h2>Testimonials</h2>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Tempora, doloremque.</p>
+    <div class="line"></div>
+    <div class="cards">
+        <div class="card1">
+            <img src="images/23.jpg" alt="">
+            <h3>James D. Sapna</h3>
+            <div class="role">Founder</div>
+            <div class="stars">★★★★★</div>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p>
+        </div>
+        <div class="card1">
+            <img src="images/24.jpg" alt="">
+            <h3>James Aditi</h3>
+            <div class="role">CEO</div>
+            <div class="stars">★★★★★</div>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p>
+        </div>
+        <div class="card1">
+            <img src="images/25.jpg" alt="">
+            <h3>James D. Shivam</h3>
+            <div class="role">Manager</div>
+            <div class="stars">★★★★★</div>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p>
+        </div>
+    </div>
+</section>
+<!-------------------------FOOTER SECTION--------------------------->
+<footer>
+    <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+    <ul class="footer-menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Testimonials</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="footer-bottom">
+        <p>Copyright ©2026; Designed by <span>ANUPMA </span></p>
+    </div>
+</footer>
+<script>
+const hamburger = document.getElementById('hamburger');
+  const menu = document.getElementById('menu');
+
+  hamburger.addEventListener('click', () => {
+    menu.classList.toggle('active');
+  });
+</script>
+</body>
+</html>
